@@ -158,7 +158,7 @@ namespace Foody_Web_App
             ApiResponseDTO readyResponse = JsonSerializer.Deserialize<ApiResponseDTO>(response.Content);
             Assert.That(readyResponse.Msg, Is.EqualTo("No food revues..."));
         }
-        //test trigger
+        // test trigger
         [OneTimeTearDown]
         public void TearDown()
         {
